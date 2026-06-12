@@ -336,7 +336,7 @@
   eyeBtn.addEventListener('click', () => {
     const isPass = pwdInput.type === 'password';
     pwdInput.type = isPass ? 'text' : 'password';
-    eyeBtn.textContent = isPass ? '🙈' : '👁';
+    eyeBtn.textContent = isPass ? '' : '👁';
   });
 
   function tryLogin() {
